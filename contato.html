@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- Página de contato com formulário -->
+<html lang="pt-BR">
+<head>
+    <!-- Metadados e configuração da página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor Marra | Contato</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Título da página -->
+    <h1>Contato</h1>
+
+    <!-- Menu de navegação -->
+    <p class="menu">
+        <a href="index.html">Início</a> |
+        <a href="sobre.html">Sobre Mim</a> |
+        <a href="gostos.html">Meus Gostos</a> |
+        <a href="hobbies.html">Hobbies</a> |
+        <a href="projetos.html">Projetos</a> |
+        <a href="galeria.html">Galeria</a> |
+        <a href="contato.html">Contato</a>
+    </p>
+
+    <!-- Formulário de contato -->
+    <div class="caixa">
+        <h2>Enviar mensagem</h2>
+        <form action="marravictor6@gmail.com" method="post" enctype="text/plain">
+            <!-- Campo: nome -->
+            <p>
+                <label for="nome"><strong>Nome:</strong></label><br>
+                <input type="text" id="nome" name="nome">
+            </p>
+            <!-- Campo: e-mail -->
+            <p>
+                <label for="email"><strong>E-mail:</strong></label><br>
+                <input type="email" id="email" name="email">
+            </p>
+            <!-- Campo: mensagem -->
+            <p>
+                <label for="mensagem"><strong>Mensagem:</strong></label><br>
+                <textarea id="mensagem" name="mensagem" rows="5" cols="30"></textarea>
+            </p>
+            <!-- Botão de envio -->
+            <p>
+                <button type="submit" class="botao">Enviar</button>
+            </p>
+        </form>
+    </div>
+
+    <!-- Rodapé -->
+    <p class="rodape">Victor Marra - Criado com HTML e CSS</p>
+</body>
+</html>

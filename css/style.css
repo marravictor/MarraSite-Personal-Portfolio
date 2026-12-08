@@ -1,0 +1,321 @@
+/* =========================================
+   Variáveis globais
+   Centralizam cores, fontes e medidas para
+   facilitar ajustes em todo o site.
+   ========================================= */
+:root {
+    /* Paleta principal */
+    --cor-fundo: #f4f7fb;
+    --cor-superficie: #ffffff;
+    --cor-superficie-suave: #eef3f8;
+    --cor-primaria: #651dd8;
+    --cor-primaria-escura: #1990e0;
+    --cor-destaque: #dbeafe;
+    --cor-texto: #1f2937;
+    --cor-texto-suave: #4b5563;
+    --cor-borda: #d1d5db;
+
+    /* Tipografia e layout */
+    --fonte-principal: "Segoe UI", Arial, sans-serif;
+    --largura-maxima: 980px;
+    --raio: 12px;
+    --raio-pequeno: 8px;
+    --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.06);
+    --transicao-padrao: 0.25s ease;
+}
+
+/* =========================================
+   Reset e base
+   Define comportamentos previsíveis para os
+   elementos principais da página.
+   ========================================= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--cor-texto);
+    background: linear-gradient(180deg, #eef4ff 0%, var(--cor-fundo) 100%);
+    margin: 0;
+    padding: 24px 16px 40px;
+}
+
+/* Limita a largura do conteúdo e centraliza a página */
+body > * {
+    width: min(100%, var(--largura-maxima));
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================================
+   Tipografia
+   Estilos para títulos, parágrafos e textos
+   em destaque.
+   ========================================= */
+h1 {
+    background: linear-gradient(135deg, #711717 0%, #f90303 100%);
+    color: #0f172a;
+    text-align: center;
+    padding: 24px 16px;
+    margin: 0 0 20px;
+    border-radius: var(--raio);
+    box-shadow: var(--sombra-suave);
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    color: #1e3a8a;
+    background-color: var(--cor-superficie-suave);
+    padding: 10px 14px;
+    margin-top: 0;
+    margin-bottom: 16px;
+    border-left: 5px solid var(--cor-primaria);
+    border-radius: var(--raio-pequeno);
+}
+
+h3 {
+    color: #1f2937;
+    margin-top: 24px;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+p {
+    font-size: 1rem;
+    margin: 0 0 14px;
+}
+
+strong {
+    color: #111827;
+}
+
+/* =========================================
+   Links e navegação
+   O menu usa a classe .menu já presente no
+   HTML, com melhor espaçamento e feedback.
+   ========================================= */
+a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    transition: color var(--transicao-padrao), background-color var(--transicao-padrao);
+}
+
+a:hover {
+    color: var(--cor-primaria-escura);
+}
+
+a:focus-visible,
+.botao:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(29, 78, 216, 0.35);
+    outline-offset: 2px;
+}
+
+.menu {
+    background-color: var(--cor-superficie);
+    padding: 14px 16px;
+    margin: 0 0 24px;
+    text-align: center;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    box-shadow: var(--sombra-suave);
+    line-height: 2;
+}
+
+.menu a {
+    display: inline-block;
+    color: var(--cor-primaria);
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+}
+
+.menu a:hover {
+    background-color: var(--cor-destaque);
+    color: var(--cor-primaria-escura);
+    text-decoration: none;
+}
+
+/* =========================================
+   Caixas de conteúdo
+   Cartões usados para organizar seções nas
+   páginas do site.
+   ========================================= */
+.caixa {
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    padding: 24px;
+    margin: 0 0 24px;
+    box-shadow: var(--sombra-suave);
+}
+
+.caixa p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================
+   Imagens
+   Mantém o tamanho padrão, mas evita que
+   imagens estourem a largura em telas menores.
+   ========================================= */
+img {
+    display: block;
+    width: auto;
+    max-width: 280px;
+    height: auto;
+    aspect-ratio: auto;
+    margin: 12px 0 16px;
+    border-radius: var(--raio-pequeno);
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Classe utilitária para centralizar imagens (ex.: foto de perfil) */
+.foto-centralizada {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+/* =========================================
+   Botões
+   Funciona tanto para links com classe .botao
+   quanto para o botão do formulário.
+   ========================================= */
+.botao {
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    padding: 10px 18px;
+    margin: 4px 8px 4px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: inherit;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--transicao-padrao), transform var(--transicao-padrao),
+        box-shadow var(--transicao-padrao);
+}
+
+.botao:hover {
+    background-color: var(--cor-primaria-escura);
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(29, 78, 216, 0.25);
+}
+
+.botao:active {
+    transform: translateY(0);
+}
+
+/* =========================================
+   Formulário de contato
+   Melhora a legibilidade e a área de clique
+   dos campos.
+   ========================================= */
+form p {
+    margin-bottom: 18px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    max-width: 520px;
+    padding: 10px 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    font: inherit;
+    color: var(--cor-texto);
+    background-color: #ffffff;
+    transition: border-color var(--transicao-padrao), box-shadow var(--transicao-padrao);
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 4px rgba(29, 78, 216, 0.12);
+    outline: none;
+}
+
+textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+/* =========================================
+   Rodapé
+   Estilo discreto para a assinatura presente
+   em todas as páginas.
+   ========================================= */
+.rodape {
+    text-align: center;
+    color: var(--cor-texto-suave);
+    font-size: 0.95rem;
+    margin-top: 32px;
+    padding: 16px 8px 0;
+    border-top: 1px solid var(--cor-borda);
+}
+
+/* =========================================
+   Responsividade
+   Ajustes para telas menores, como celulares.
+   ========================================= */
+@media (max-width: 640px) {
+    body {
+        padding: 16px 12px 32px;
+    }
+
+    h1 {
+        font-size: 1.75rem;
+        padding: 20px 12px;
+    }
+
+    h2 {
+        font-size: 1.25rem;
+    }
+
+    .menu {
+        padding: 12px;
+    }
+
+    .menu a {
+        padding: 4px 8px;
+    }
+
+    .caixa {
+        padding: 18px;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .botao {
+        width: 100%;
+        text-align: center;
+        margin-right: 0;
+    }
+}
