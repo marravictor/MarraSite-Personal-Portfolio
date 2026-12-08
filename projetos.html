@@ -1,57 +1,195 @@
-<!DOCTYPE html>
-<!-- Página com projetos desenvolvidos -->
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <!-- Metadados e configuração da página -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Victor Marra | Projetos</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projetos de Victor Marra: sites e experimentos criados para praticar desenvolvimento web e transformar ideias em realidade.">
+  <meta name="author" content="Victor Marra">
+  <meta name="theme-color" content="#651dd8">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Projetos | Victor Marra">
+  <meta property="og:description" content="ConheÃ§a os projetos desenvolvidos por Victor Marra.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="img/projeto-tlou.jpg">
+  <title>Projetos | Victor Marra</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Título da página -->
-    <h1>Projetos</h1>
+  <a class="skip-link" href="#conteudo">Pular para o conteÃºdo</a>
+  <div class="page-bg" aria-hidden="true"></div>
 
-    <!-- Menu de navegação -->
-    <p class="menu">
-        <a href="index.html">Início</a> |
-        <a href="sobre.html">Sobre Mim</a> |
-        <a href="gostos.html">Meus Gostos</a> |
-        <a href="hobbies.html">Hobbies</a> |
-        <a href="projetos.html">Projetos</a> |
-        <a href="galeria.html">Galeria</a> |
-        <a href="contato.html">Contato</a>
-    </p>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="NavegaÃ§Ã£o principal">
+      <a class="brand" href="index.html" aria-label="PÃ¡gina inicial">
+        <span class="brand-mark" aria-hidden="true">VM</span>
+        <span class="brand-name">Victor <span>Marra</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="menu-principal">
+        <li><a href="index.html">InÃ­cio</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html" class="active" aria-current="page">Projetos</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="gostos.html">Gostos</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contato.html" class="nav-cta">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- Projeto: BeastCore -->
-    <div class="caixa">
-        <h2>BeastCore</h2>
-        <img src="img/projeto-beastcore.svg" alt="BeastCore - captura do projeto pendente">
-        <p><strong>Linguagens:</strong> HTML, CSS, JavaScript</p>
-        <p><strong>Descrição:</strong> Site de academia para praticar web.</p>
-        <p><em>Captura real do projeto ainda não disponível na pasta local.</em></p>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">InÃ­cio</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span class="current">Projetos</span>
+        </nav>
+        <p class="section-kicker reveal">PortfÃ³lio</p>
+        <h1 class="reveal" style="--delay: 70ms;">Meus <span class="highlight">projetos</span></h1>
+        <p class="reveal" style="--delay: 140ms;">Alguns projetos que desenvolvi para praticar, aprender e transformar ideias em experiÃªncias reais na web.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="projects-grid">
+          <article class="project-card reveal" style="--delay: 60ms;">
+            <div class="project-media">
+              <img src="img/projeto-tlou.jpg" alt="PrÃ©via do projeto The Last of Us Ultimate Fan Archive" loading="lazy" decoding="async" width="1280" height="800">
+              <span class="project-badge badge-live">Destaque</span>
+            </div>
+            <div class="project-body">
+              <h3>The Last of Us â€” Ultimate Fan Archive</h3>
+              <p>Projeto pessoal dedicado Ã  franquia The Last of Us, reunindo conteÃºdo sobre jogos, personagens, infectados, armas, locais, facÃ§Ãµes, linha do tempo e galeria.</p>
+              <p>Desenvolvido com foco em identidade visual cinematogrÃ¡fica, organizaÃ§Ã£o de conteÃºdo editorial e recursos dinÃ¢micos em PHP/SQLite, incluindo pÃ¡ginas individuais, busca e estrutura de navegaÃ§Ã£o completa.</p>
+              <div class="project-tags">
+                <span class="tag tag-accent">PHP</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">SQLite</span>
+              </div>
+              <div class="project-links">
+                <a class="btn btn-primary btn-sm" href="https://github.com/marravictor/the-last-of-us" target="_blank" rel="noopener noreferrer">
+                  Ver no GitHub
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 120ms;">
+            <div class="project-media">
+              <img src="img/projeto-beastcore.svg" alt="PrÃ©via ilustrativa do projeto BeastCore" loading="lazy" decoding="async" width="1200" height="750">
+              <span class="project-badge">Projeto de estudo</span>
+            </div>
+            <div class="project-body">
+              <h3>BeastCore</h3>
+              <p>Site de academia criado para praticar desenvolvimento web, explorando estrutura de pÃ¡ginas, estilo visual e interatividade.</p>
+              <div class="project-tags">
+                <span class="tag tag-accent">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <p class="text-muted" style="font-size: 0.85rem; margin-top: 4px;">PrÃ©via ilustrativa â€” captura real serÃ¡ adicionada futuramente.</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 180ms;">
+            <div class="project-media">
+              <img src="img/projeto-jogos.svg" alt="PrÃ©via ilustrativa do projeto Site sobre jogos" loading="lazy" decoding="async" width="1200" height="750">
+              <span class="project-badge">Projeto de estudo</span>
+            </div>
+            <div class="project-body">
+              <h3>Site sobre jogos</h3>
+              <p>Projeto temÃ¡tico sobre jogos, desenvolvido para praticar a criaÃ§Ã£o de pÃ¡ginas com HTML e CSS, organizaÃ§Ã£o de conteÃºdo e layout.</p>
+              <div class="project-tags">
+                <span class="tag tag-accent">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <p class="text-muted" style="font-size: 0.85rem; margin-top: 4px;">PrÃ©via ilustrativa â€” captura real serÃ¡ adicionada futuramente.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <p class="section-kicker">GitHub</p>
+            <h2>Acompanhe minha evoluÃ§Ã£o</h2>
+            <p>No meu GitHub vocÃª pode ver meus projetos e acompanhar o que estou aprendendo e construindo.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="https://github.com/marravictor" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Visitar GitHub</a>
+            <a href="contato.html" class="btn btn-outline">Contato</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">VM</span>
+            <span class="brand-name">Victor <span>Marra</span></span>
+          </a>
+          <p>PortfÃ³lio pessoal criado para compartilhar minha trajetÃ³ria, interesses e projetos.</p>
+          <div class="footer-social">
+            <a class="social-link" href="https://github.com/marravictor" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/victor-marra-11ab88402/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
+            </a>
+            <a class="social-link" href="mailto:marravictor6@gmail.com" aria-label="E-mail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m22 7-8.97 6.3a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>NavegaÃ§Ã£o</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">InÃ­cio</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Interesses</h4>
+          <ul class="footer-links">
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="gostos.html">Gostos pessoais</a></li>
+            <li><a href="projetos.html">Meus projetos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Victor Marra. Todos os direitos reservados.</p>
+        <p>Feito com HTML, CSS e JavaScript.</p>
+      </div>
     </div>
+  </footer>
 
-    <!-- Projeto: Site sobre jogos -->
-    <div class="caixa">
-        <h2>Site sobre jogos</h2>
-        <img src="img/projeto-jogos.svg" alt="Site sobre jogos - captura do projeto pendente">
-        <p><strong>Linguagens:</strong> HTML, CSS</p>
-        <p><strong>Descrição:</strong> Projeto sobre jogos.</p>
-        <p><em>Captura real do projeto ainda não disponível na pasta local.</em></p>
-    </div>
+  <button class="back-to-top" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
 
-    <!-- Projeto: The Last of Us (projeto pessoal) -->
-    <div class="caixa">
-        <h2>The Last of Us — Ultimate Fan Archive</h2>
-        <img src="img/projeto-tlou.jpg" alt="Captura real do projeto The Last of Us">
-        <p><strong>Linguagens:</strong> PHP, HTML, CSS, JavaScript, SQLite</p>
-        <p><strong>Descrição:</strong> Projeto pessoal dedicado à franquia The Last of Us, reunindo conteúdo sobre jogos, personagens, infectados, armas, locais, facções, linha do tempo e galeria.</p>
-        <p><strong>Desenvolvimento:</strong> Desenvolvi o site com foco em identidade visual cinematográfica, organização de conteúdo editorial e recursos dinâmicos em PHP/SQLite, incluindo páginas individuais, busca e estrutura de navegação completa.</p>
-        <p><a href="https://github.com/marravictor/the-last-of-us" class="botao" target="_blank" rel="noopener noreferrer">Visitar projeto</a></p>
-    </div>
-
-    <!-- Rodapé -->
-    <p class="rodape">Victor Marra - Criado com HTML e CSS</p>
+  <script src="js/main.js" defer></script>
 </body>
 </html>

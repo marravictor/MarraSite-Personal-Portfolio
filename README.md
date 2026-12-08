@@ -1,70 +1,98 @@
-# Meu Site Pessoal — Victor Marra
+# MarraSite — Portfólio Pessoal
 
-Site pessoal moderno e responsivo desenvolvido com **HTML5, CSS3 e JavaScript básico** (sem frameworks e sem backend).
+Portfólio pessoal do **Victor Marra**, desenvolvido com **HTML, CSS e JavaScript puro**. O projeto foi remasterizado com foco em visual moderno, responsividade, acessibilidade e publicação gratuita no **Render** como site estático.
 
-## Como executar
+## ✨ Visão geral
 
-1. Baixe ou copie a pasta do projeto.
-2. Abra o arquivo `index.html` diretamente no navegador (duplo clique).
-3. Não é necessário instalar dependências ou servidor.
+O site apresenta:
+- Página inicial com apresentação pessoal e destaques
+- Página **Sobre mim** com informações e objetivos
+- Página de **Projetos** com trabalhos e estudos
+- Página de **Hobbies**
+- Página de **Gostos pessoais** (jogos, MMA e animes)
+- **Galeria** de imagens
+- Página de **Contato** com links diretos e formulário via `mailto`
+- Seção de **tecnologias** com ícones oficiais
 
-## Estrutura do projeto
+## 🛠️ Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+- Git & GitHub
+- [Devicon](https://devicon.dev/) (ícones das tecnologias)
+
+## 📁 Estrutura do projeto
 
 ```text
-meu-site-pessoal/
-├── index.html        # Página inicial
-├── sobre.html        # Sobre mim
-├── gostos.html       # Meus gostos
-├── hobbies.html      # Hobbies
-├── projetos.html     # Projetos
-├── galeria.html      # Galeria de imagens
-├── contato.html      # Contato
+.
 ├── css/
-│   └── style.css     # Estilos globais (cores, layout, responsivo)
+│   └── style.css          # Estilos globais, layout e responsividade
+├── img/                   # Imagens do site e prévias de projetos
 ├── js/
-│   └── script.js     # Menu mobile, tema, galeria, filtros, topo, ano
-└── img/              # Imagens do site (substitua pelas suas)
+│   └── main.js            # Menu mobile, animações, scroll e formulário
+├── index.html             # Página inicial
+├── sobre.html             # Sobre mim
+├── projetos.html          # Projetos
+├── hobbies.html           # Hobbies
+├── gostos.html            # Gostos pessoais
+├── galeria.html           # Galeria
+├── contato.html           # Contato
+├── favicon.svg            # Ícone do site
+├── render.yaml            # Configuração de deploy no Render (Static Site)
+├── robots.txt             # Diretrizes para crawlers
+├── sitemap.xml            # Sitemap para SEO
+└── README.md
 ```
 
-## Como editar
+## ▶️ Como executar localmente
 
-### Trocar seu nome e textos
-- Abra os arquivos `.html` e procure por **"Victor Marra"** ou pelos textos de exemplo (ex.: `[Adicionar idade]`, `[Edite aqui]`).
-- Os comentários no HTML indicam onde editar dados, cards e seções.
+Por ser um site estático, você pode abrir o `index.html` diretamente no navegador. Para uma experiência mais fiel (recomendada), use um servidor local:
 
-### Alterar cores principais
-- Abra `css/style.css` e edite as variáveis no topo do arquivo (`:root`), como `--primary`, `--secondary`, `--bg`, `--text`.
+### Opção 1 — Python
+```bash
+python -m http.server 8000
+```
+Depois acesse: `http://localhost:8000`
 
-### Substituir imagens
-- Coloque suas imagens na pasta `img/` e mantenha os mesmos nomes (`perfil.jpg`, `banner.jpg`, etc.) **ou** atualize o atributo `src` nas tags `<img>` nos arquivos HTML.
-- Os arquivos em `img/` são placeholders de exemplo e podem ser substituídos.
+### Opção 2 — VS Code (Live Server)
+Abra a pasta do projeto e use a extensão **Live Server**.
 
-### Adicionar novos cards (gostos, hobbies, projetos)
-- Copie um bloco `<article class="card"> ... </article>` na página desejada e edite o conteúdo.
-- Em `gostos.html`, `hobbies.html` e `projetos.html` há comentários indicando onde copiar.
+## 🚀 Deploy no Render (Static Site)
 
-### Adicionar novos projetos
-- Em `projetos.html`, copie um card de projeto e edite: imagem, nome, linguagens, descrição, status e links (Visualizar/GitHub).
+Este projeto está preparado para hospedagem gratuita no **Render** como **Static Site** (sem Node.js).
 
-### Galeria: novas imagens e categorias
-- Em `galeria.html`, copie um `<article class="gallery-item" data-category="...">`.
-- Categorias usadas: `jogos`, `projetos`, `hobbies`, `outros` (ou crie novas e adicione botões de filtro).
+### Configuração recomendada
 
-### Texto sobre imagens (position)
-- O site usa contêineres `.media` com `position: relative` e `.media-overlay` com `position: absolute` para exibir texto sobre imagens. Você pode reutilizar esse padrão em qualquer card/imagem.
+- **Type:** Static Site
+- **Branch:** `main`
+- **Root Directory:** *(deixar em branco / raiz do projeto)*
+- **Build Command:** `echo "Build concluido"`
+- **Publish Directory:** `.`
 
-## Funcionalidades (JavaScript)
+O arquivo [`render.yaml`](./render.yaml) já está incluído no repositório com essa configuração.
 
-- Menu responsivo (hambúrguer) no celular
-- Alternância de tema claro/escuro (salvo no `localStorage`, se disponível)
-- Botão "Voltar ao topo"
-- Galeria com ampliação (lightbox) e filtros por categoria
-- Ano automático no rodapé
-- Animações suaves respeitando `prefers-reduced-motion`
+> **Nota:** Após a publicação, atualize a URL final do site em `robots.txt` e `sitemap.xml` (substitua `https://marrasite-personal-portfolio.onrender.com` pelo domínio real do Render, se for diferente).
 
-## Observações
+## ✅ Melhorias aplicadas na remasterização
 
-- O formulário de contato é **demonstrativo** (usa `mailto:`) e não possui backend.
-- Links de redes sociais são placeholders (`#`) — substitua pelos seus links reais.
-- Algumas imagens de placeholder podem estar em formato SVG salvas com extensão `.jpg` para manter os caminhos do projeto; você pode substituí-las por fotos reais quando quiser.
-- Teste de responsividade: recomenda-se abrir no navegador e usar o modo responsivo (DevTools) para conferir celular/tablet. Verificação automática completa de layout em todos os dispositivos não foi executada neste ambiente.
+- Novo design visual moderno com identidade consistente
+- Layout totalmente responsivo (desktop, tablet e mobile)
+- Navegação fixa com menu mobile acessível
+- Animações suaves de entrada (com respeito a `prefers-reduced-motion`)
+- Seção de tecnologias com ícones oficiais
+- Correção de encoding, links e estrutura HTML
+- Otimização de imagens pesadas
+- SEO básico (meta tags, Open Graph, sitemap, robots)
+- Favicon, botão de voltar ao topo e melhorias de acessibilidade
+- Preparação para deploy no Render sem dependência de Node.js
+
+## 📬 Contato
+
+- GitHub: [github.com/marravictor](https://github.com/marravictor)
+- LinkedIn: [Victor Marra](https://www.linkedin.com/in/victor-marra-11ab88402/)
+- E-mail: [marravictor6@gmail.com](mailto:marravictor6@gmail.com)
+
+## 📄 Licença
+
+Projeto pessoal de portfólio. Conteúdo e imagens pessoais pertencem ao autor.

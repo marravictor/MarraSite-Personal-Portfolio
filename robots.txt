@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Atualize a URL abaixo com o domínio final do Render quando o site estiver publicado.
+Sitemap: https://marrasite-personal-portfolio.onrender.com/sitemap.xml

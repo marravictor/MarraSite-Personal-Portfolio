@@ -1,55 +1,189 @@
-<!DOCTYPE html>
-<!-- Página de contato com formulário -->
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <!-- Metadados e configuração da página -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Victor Marra | Contato</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Entre em contato com Victor Marra por e-mail, GitHub ou LinkedIn.">
+  <meta name="author" content="Victor Marra">
+  <meta name="theme-color" content="#651dd8">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Contato | Victor Marra">
+  <meta property="og:description" content="Fale com Victor Marra pelas redes ou envie uma mensagem.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image" content="img/victor.webp">
+  <title>Contato | Victor Marra</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Título da página -->
-    <h1>Contato</h1>
+  <a class="skip-link" href="#conteudo">Pular para o conteÃºdo</a>
+  <div class="page-bg" aria-hidden="true"></div>
 
-    <!-- Menu de navegação -->
-    <p class="menu">
-        <a href="index.html">Início</a> |
-        <a href="sobre.html">Sobre Mim</a> |
-        <a href="gostos.html">Meus Gostos</a> |
-        <a href="hobbies.html">Hobbies</a> |
-        <a href="projetos.html">Projetos</a> |
-        <a href="galeria.html">Galeria</a> |
-        <a href="contato.html">Contato</a>
-    </p>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="NavegaÃ§Ã£o principal">
+      <a class="brand" href="index.html" aria-label="PÃ¡gina inicial">
+        <span class="brand-mark" aria-hidden="true">VM</span>
+        <span class="brand-name">Victor <span>Marra</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="menu-principal">
+        <li><a href="index.html">InÃ­cio</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="gostos.html">Gostos</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contato.html" class="nav-cta active" aria-current="page">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- Formulário de contato -->
-    <div class="caixa">
-        <h2>Enviar mensagem</h2>
-        <form action="marravictor6@gmail.com" method="post" enctype="text/plain">
-            <!-- Campo: nome -->
-            <p>
-                <label for="nome"><strong>Nome:</strong></label><br>
-                <input type="text" id="nome" name="nome">
-            </p>
-            <!-- Campo: e-mail -->
-            <p>
-                <label for="email"><strong>E-mail:</strong></label><br>
-                <input type="email" id="email" name="email">
-            </p>
-            <!-- Campo: mensagem -->
-            <p>
-                <label for="mensagem"><strong>Mensagem:</strong></label><br>
-                <textarea id="mensagem" name="mensagem" rows="5" cols="30"></textarea>
-            </p>
-            <!-- Botão de envio -->
-            <p>
-                <button type="submit" class="botao">Enviar</button>
-            </p>
-        </form>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">InÃ­cio</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span class="current">Contato</span>
+        </nav>
+        <p class="section-kicker reveal">Fale comigo</p>
+        <h1 class="reveal" style="--delay: 70ms;">Entre em <span class="highlight">contato</span></h1>
+        <p class="reveal" style="--delay: 140ms;">Quer trocar uma ideia, dar um feedback ou conhecer melhor meus projetos? Me chama por aqui.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-panel reveal">
+            <p class="section-kicker">Canais</p>
+            <h3>Vamos nos conectar</h3>
+            <p>VocÃª pode me encontrar nas redes abaixo ou enviar uma mensagem diretamente pelo formulÃ¡rio.</p>
+
+            <div class="contact-cards">
+              <a class="contact-card" href="mailto:marravictor6@gmail.com">
+                <span class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m22 7-8.97 6.3a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <div>
+                  <h4>E-mail</h4>
+                  <p>marravictor6@gmail.com</p>
+                  <span class="link-hint">Enviar mensagem</span>
+                </div>
+              </a>
+
+              <a class="contact-card" href="https://github.com/marravictor" target="_blank" rel="noopener noreferrer">
+                <span class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                </span>
+                <div>
+                  <h4>GitHub</h4>
+                  <p>github.com/marravictor</p>
+                  <span class="link-hint">Ver projetos</span>
+                </div>
+              </a>
+
+              <a class="contact-card" href="https://www.linkedin.com/in/victor-marra-11ab88402/" target="_blank" rel="noopener noreferrer">
+                <span class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
+                </span>
+                <div>
+                  <h4>LinkedIn</h4>
+                  <p>Victor Marra</p>
+                  <span class="link-hint">Conectar</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-panel reveal" style="--delay: 100ms;">
+            <p class="section-kicker">Mensagem</p>
+            <h3>Envie uma mensagem</h3>
+            <p>Preencha o formulÃ¡rio abaixo e seu aplicativo de e-mail serÃ¡ aberto com a mensagem pronta para envio.</p>
+
+            <form id="contact-form" action="mailto:marravictor6@gmail.com" method="post" enctype="text/plain" novalidate>
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" autocomplete="email" required>
+              </div>
+              <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem aqui..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Enviar mensagem
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </button>
+              <p class="form-note">Este formulÃ¡rio abre o seu aplicativo de e-mail (nÃ£o hÃ¡ backend no site). Se preferir, escreva diretamente para <a href="mailto:marravictor6@gmail.com">marravictor6@gmail.com</a>.</p>
+              <div id="form-status" class="form-status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">VM</span>
+            <span class="brand-name">Victor <span>Marra</span></span>
+          </a>
+          <p>PortfÃ³lio pessoal criado para compartilhar minha trajetÃ³ria, interesses e projetos.</p>
+          <div class="footer-social">
+            <a class="social-link" href="https://github.com/marravictor" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/victor-marra-11ab88402/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
+            </a>
+            <a class="social-link" href="mailto:marravictor6@gmail.com" aria-label="E-mail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m22 7-8.97 6.3a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>NavegaÃ§Ã£o</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">InÃ­cio</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="projetos.html">Projetos</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Interesses</h4>
+          <ul class="footer-links">
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="gostos.html">Gostos pessoais</a></li>
+            <li><a href="projetos.html">Meus projetos</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Victor Marra. Todos os direitos reservados.</p>
+        <p>Feito com HTML, CSS e JavaScript.</p>
+      </div>
     </div>
+  </footer>
 
-    <!-- Rodapé -->
-    <p class="rodape">Victor Marra - Criado com HTML e CSS</p>
+  <button class="back-to-top" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
