@@ -1,376 +1,60 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PortfÃ³lio pessoal de Victor Marra. ConheÃ§a sua trajetÃ³ria, interesses, projetos e formas de contato em um site moderno e responsivo.">
-  <meta name="author" content="Victor Marra">
-  <meta name="theme-color" content="#651dd8">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Victor Marra | PortfÃ³lio Pessoal">
-  <meta property="og:description" content="ConheÃ§a Victor Marra, seus projetos, interesses e objetivos em um portfÃ³lio pessoal moderno.">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:image" content="img/victor.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Victor Marra | PortfÃ³lio Pessoal">
-  <meta name="twitter:description" content="PortfÃ³lio pessoal de Victor Marra com projetos, gostos e contato.">
-  <meta name="twitter:image" content="img/victor.webp">
-  <title>Victor Marra | PortfÃ³lio Pessoal</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarraSite | Início</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Pular para o conteÃºdo</a>
-  <div class="page-bg" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <nav class="nav-bar" aria-label="NavegaÃ§Ã£o principal">
-      <a class="brand" href="index.html" aria-label="PÃ¡gina inicial">
-        <span class="brand-mark" aria-hidden="true">VM</span>
-        <span class="brand-name">Victor <span>Marra</span></span>
-      </a>
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="menu-principal">
-        <li><a href="index.html" class="active" aria-current="page">InÃ­cio</a></li>
-        <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="projetos.html">Projetos</a></li>
-        <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="gostos.html">Gostos</a></li>
-        <li><a href="galeria.html">Galeria</a></li>
-        <li><a href="contato.html" class="nav-cta">Contato</a></li>
-      </ul>
-    </nav>
-  </header>
+    <!-- Cabeçalho com o nome do site e o menu -->
+    <header class="cabecalho">
+        <p class="logo">MarraSite</p>
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre mim</a>
+            <a href="gostos.html">Gostos</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
 
-  <main id="conteudo">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="hero-eyebrow reveal">
-            <span class="dot" aria-hidden="true"></span>
-            PortfÃ³lio pessoal
-          </p>
-          <h1 class="hero-title reveal" style="--delay: 80ms;">
-            OlÃ¡, eu sou
-            <span class="name">Victor Marra.</span>
-          </h1>
-          <p class="hero-subtitle reveal" style="--delay: 160ms;">
-            Estudante de Americana-SP, apaixonado por tecnologia, esportes e aprendizado constante.
-            Este espaÃ§o reÃºne um pouco da minha histÃ³ria, meus interesses e os projetos que venho construindo.
-          </p>
-          <div class="hero-actions reveal" style="--delay: 240ms;">
-            <a href="projetos.html" class="btn btn-primary">
-              Ver projetos
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-            <a href="sobre.html" class="btn btn-outline">Sobre mim</a>
-          </div>
-          <div class="hero-meta reveal" style="--delay: 320ms;">
-            <div class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.7"/></svg>
-              </span>
-              <div>
-                <span class="meta-label">Local</span>
-                <span class="meta-value">Americana, SP</span>
-              </div>
-            </div>
-            <div class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 7 8-4 8 4-8 4-8-4Z"/><path d="M12 11v9"/><path d="M20 7v5c0 3-4 5-8 5s-8-2-8-5V7"/></svg>
-              </span>
-              <div>
-                <span class="meta-label">Foco</span>
-                <span class="meta-value">Aprendizado &amp; evoluÃ§Ã£o</span>
-              </div>
-            </div>
-            <div class="meta-item">
-              <span class="meta-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4"/><path d="m6.3 6.3 2.8 2.8"/><path d="M2 12h4"/><path d="m6.3 17.7 2.8-2.8"/><path d="M12 22v-4"/><path d="m17.7 17.7-2.8-2.8"/><path d="M22 12h-4"/><path d="m17.7 6.3-2.8 2.8"/><circle cx="12" cy="12" r="3"/></svg>
-              </span>
-              <div>
-                <span class="meta-label">Objetivo</span>
-                <span class="meta-value">Futuro no Direito</span>
-              </div>
-            </div>
-          </div>
+    <!-- Conteúdo principal da página -->
+    <main class="conteudo">
+        <h1>Bem-vindo!</h1>
+
+        <!-- Seção de apresentação -->
+        <div class="caixa">
+            <h2>Olá!</h2>
+            <p>Eu sou o Victor Marra.</p>
+            <p>Este é meu site pessoal, um espaço para compartilhar um pouco sobre mim, meus interesses e projetos.</p>
+            <img src="img/victor.webp" alt="Foto de Victor Marra">
+            <p>
+                <a href="sobre.html" class="botao">Conheça mais sobre mim</a>
+                <a href="projetos.html" class="botao">Veja meus projetos</a>
+            </p>
         </div>
 
-        <div class="hero-visual reveal" style="--delay: 180ms;">
-          <div class="hero-portrait-wrap">
-            <img src="img/victor.webp" alt="Foto de Victor Marra" class="hero-portrait" width="640" height="640" fetchpriority="high" decoding="async">
-          </div>
-          <div class="floating-card card-code" aria-hidden="true">
-            <span class="fc-icon">&lt;/&gt;</span>
-            <span>Curioso por tecnologia</span>
-          </div>
-          <div class="floating-card card-location" aria-hidden="true">
-            <span class="fc-icon">ðŸ“</span>
-            <span>Americana, SP</span>
-          </div>
+        <!-- Seção sobre quem sou eu -->
+        <div class="caixa">
+            <h2>Quem sou eu</h2>
+            <p>Sou o Victor Marra, estudante que gosta de jogar bola, academia, jogar, ouvir músicas, ler e estudar.</p>
         </div>
-      </div>
-    </section>
 
-    <!-- Sobre preview -->
-    <section class="section">
-      <div class="container">
-        <div class="about-preview">
-          <div class="about-preview-media reveal">
-            <img src="img/victor.webp" alt="Victor Marra" loading="lazy" decoding="async" width="640" height="640">
-          </div>
-          <div class="about-preview-content reveal" style="--delay: 100ms;">
-            <p class="section-kicker">Sobre mim</p>
-            <h2 class="section-title">Um pouco da minha <span class="highlight">histÃ³ria</span></h2>
-            <p>Meu nome Ã© Victor Marra. Sou estudante e gosto de aprender coisas novas, explorar tecnologia e colocar ideias em prÃ¡tica atravÃ©s de projetos.</p>
-            <p>No meu dia a dia, tambÃ©m valorizo a disciplina e os momentos de lazer â€” seja jogando bola, treinando, jogando, ouvindo mÃºsicas ou lendo.</p>
-            <ul class="info-list">
-              <li><span class="label">Nome</span><span class="value">Victor Marra</span></li>
-              <li><span class="label">Cidade</span><span class="value">Americana - SP</span></li>
-              <li><span class="label">Escolaridade</span><span class="value">Ensino MÃ©dio</span></li>
-            </ul>
-            <div>
-              <a href="sobre.html" class="btn btn-outline btn-sm">Conhecer mais</a>
-            </div>
-          </div>
+        <!-- Seção de objetivos -->
+        <div class="caixa">
+            <h2>Meus objetivos</h2>
+            <p>Quero evoluir minhas habilidades e construir um futuro em direito como delegado.</p>
         </div>
-      </div>
-    </section>
+    </main>
 
-    <!-- Destaques -->
-    <section class="section section-sm">
-      <div class="container">
-        <div class="section-header centered reveal">
-          <p class="section-kicker">Destaques</p>
-          <h2 class="section-title">O que vocÃª encontra por <span class="highlight">aqui</span></h2>
-          <p class="section-description">Um espaÃ§o pessoal para compartilhar quem eu sou, o que gosto de fazer e o que venho construindo.</p>
-        </div>
-        <div class="grid-3">
-          <article class="card feature-card reveal" style="--delay: 60ms;">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <h3>Minha trajetÃ³ria</h3>
-            <p>Um pouco sobre quem eu sou, minha rotina, meus objetivos e o que me motiva a evoluir.</p>
-            <a class="card-link" href="sobre.html">Ver sobre mim <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          </article>
-          <article class="card feature-card reveal" style="--delay: 120ms;">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m8 3 4 8 5-5 5 15H2L8 3Z"/></svg>
-            </div>
-            <h3>Projetos</h3>
-            <p>Ideias e projetos que desenvolvi para praticar, aprender e transformar curiosidade em criaÃ§Ã£o.</p>
-            <a class="card-link" href="projetos.html">Ver projetos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          </article>
-          <article class="card feature-card reveal" style="--delay: 180ms;">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"/><path d="m9 10 2 2 4-4"/></svg>
-            </div>
-            <h3>Gostos e hobbies</h3>
-            <p>Dos treinos e jogos aos animes e histÃ³rias que me inspiram â€” um pouco do que faz parte de mim.</p>
-            <a class="card-link" href="gostos.html">Explorar gostos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          </article>
-        </div>
-      </div>
-    </section>
+    <!-- Rodapé do site -->
+    <footer class="rodape">
+        <p>Site criado por Victor Marra - 2026</p>
+    </footer>
 
-    <!-- Tecnologias -->
-    <section class="section" id="tecnologias">
-      <div class="container">
-        <div class="section-header centered reveal">
-          <p class="section-kicker">Tecnologias</p>
-          <h2 class="section-title">Ferramentas que eu <span class="highlight">utilizo</span></h2>
-          <p class="section-description">Tecnologias que venho estudando e usando nos meus projetos para dar vida Ã s minhas ideias na web.</p>
-        </div>
-        <div class="tech-grid">
-          <article class="tech-card reveal" style="--delay: 40ms;">
-            <div class="tech-icon">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="Logo do HTML5" width="42" height="42" loading="lazy">
-            </div>
-            <h3>HTML5</h3>
-            <p>Estrutura semÃ¢ntica para pÃ¡ginas claras e bem organizadas.</p>
-            <span class="tech-level">Base da web</span>
-          </article>
-          <article class="tech-card reveal" style="--delay: 90ms;">
-            <div class="tech-icon">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="Logo do CSS3" width="42" height="42" loading="lazy">
-            </div>
-            <h3>CSS3</h3>
-            <p>Estilos, layouts responsivos e visual moderno para interfaces.</p>
-            <span class="tech-level">EstilizaÃ§Ã£o</span>
-          </article>
-          <article class="tech-card reveal" style="--delay: 140ms;">
-            <div class="tech-icon">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="Logo do JavaScript" width="42" height="42" loading="lazy">
-            </div>
-            <h3>JavaScript</h3>
-            <p>Interatividade e comportamento dinÃ¢mico nas pÃ¡ginas.</p>
-            <span class="tech-level">Interatividade</span>
-          </article>
-          <article class="tech-card reveal" style="--delay: 190ms;">
-            <div class="tech-icon">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Logo do Git" width="42" height="42" loading="lazy">
-            </div>
-            <h3>Git</h3>
-            <p>Controle de versÃ£o para acompanhar e organizar a evoluÃ§Ã£o dos projetos.</p>
-            <span class="tech-level">Versionamento</span>
-          </article>
-          <article class="tech-card reveal" style="--delay: 240ms;">
-            <div class="tech-icon">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="Logo do GitHub" width="42" height="42" loading="lazy">
-            </div>
-            <h3>GitHub</h3>
-            <p>Onde publico meus projetos e compartilho meu aprendizado.</p>
-            <span class="tech-level">PortfÃ³lio</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projetos preview -->
-    <section class="section section-sm">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-kicker">Projetos</p>
-          <h2 class="section-title">Algumas coisas que jÃ¡ <span class="highlight">construÃ­</span></h2>
-          <p class="section-description">Projetos pessoais que me ajudaram a praticar, experimentar e evoluir.</p>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card reveal" style="--delay: 60ms;">
-            <div class="project-media">
-              <img src="img/projeto-tlou.jpg" alt="PrÃ©via do projeto The Last of Us Ultimate Fan Archive" loading="lazy" decoding="async" width="1280" height="800">
-              <span class="project-badge badge-live">Projeto pessoal</span>
-            </div>
-            <div class="project-body">
-              <h3>The Last of Us â€” Ultimate Fan Archive</h3>
-              <p>Um arquivo de fÃ£ dedicado Ã  franquia, reunindo conteÃºdo sobre jogos, personagens, infectados e muito mais.</p>
-              <div class="project-tags">
-                <span class="tag tag-accent">PHP</span>
-                <span class="tag">HTML</span>
-                <span class="tag">CSS</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">SQLite</span>
-              </div>
-              <div class="project-links">
-                <a class="btn btn-outline btn-sm" href="https://github.com/marravictor/the-last-of-us" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal" style="--delay: 120ms;">
-            <div class="project-media">
-              <img src="img/projeto-beastcore.svg" alt="PrÃ©via do projeto BeastCore" loading="lazy" decoding="async" width="800" height="500">
-              <span class="project-badge">Estudo</span>
-            </div>
-            <div class="project-body">
-              <h3>BeastCore</h3>
-              <p>Site de academia criado para praticar desenvolvimento web e estruturaÃ§Ã£o de pÃ¡ginas.</p>
-              <div class="project-tags">
-                <span class="tag tag-accent">HTML</span>
-                <span class="tag">CSS</span>
-                <span class="tag">JavaScript</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal" style="--delay: 180ms;">
-            <div class="project-media">
-              <img src="img/projeto-jogos.svg" alt="PrÃ©via do projeto Site sobre jogos" loading="lazy" decoding="async" width="800" height="500">
-              <span class="project-badge">Estudo</span>
-            </div>
-            <div class="project-body">
-              <h3>Site sobre jogos</h3>
-              <p>Projeto temÃ¡tico sobre jogos, desenvolvido para praticar HTML e CSS.</p>
-              <div class="project-tags">
-                <span class="tag tag-accent">HTML</span>
-                <span class="tag">CSS</span>
-              </div>
-            </div>
-          </article>
-        </div>
-        <div class="mt-32 reveal">
-          <a href="projetos.html" class="btn btn-ghost">Ver todos os projetos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="width:18px;height:18px;"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="section-sm">
-      <div class="container">
-        <div class="cta-banner reveal">
-          <div>
-            <p class="section-kicker">Contato</p>
-            <h2>Quer trocar uma ideia?</h2>
-            <p>Fique Ã  vontade para visitar meu GitHub ou mandar uma mensagem. Vou ficar feliz em responder.</p>
-          </div>
-          <div class="cta-actions">
-            <a href="contato.html" class="btn btn-primary">Falar comigo</a>
-            <a href="https://github.com/marravictor" class="btn btn-outline" target="_blank" rel="noopener noreferrer">GitHub</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="brand" href="index.html">
-            <span class="brand-mark" aria-hidden="true">VM</span>
-            <span class="brand-name">Victor <span>Marra</span></span>
-          </a>
-          <p>PortfÃ³lio pessoal criado para compartilhar minha trajetÃ³ria, interesses e projetos.</p>
-          <div class="footer-social">
-            <a class="social-link" href="https://github.com/marravictor" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            </a>
-            <a class="social-link" href="https://www.linkedin.com/in/victor-marra-11ab88402/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
-            </a>
-            <a class="social-link" href="mailto:marravictor6@gmail.com" aria-label="E-mail">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m22 7-8.97 6.3a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="footer-col">
-          <h4>NavegaÃ§Ã£o</h4>
-          <ul class="footer-links">
-            <li><a href="index.html">InÃ­cio</a></li>
-            <li><a href="sobre.html">Sobre</a></li>
-            <li><a href="projetos.html">Projetos</a></li>
-            <li><a href="galeria.html">Galeria</a></li>
-            <li><a href="contato.html">Contato</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Interesses</h4>
-          <ul class="footer-links">
-            <li><a href="hobbies.html">Hobbies</a></li>
-            <li><a href="gostos.html">Gostos pessoais</a></li>
-            <li><a href="projetos.html">Meus projetos</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="current-year">2026</span> Victor Marra. Todos os direitos reservados.</p>
-        <p>Feito com HTML, CSS e JavaScript.</p>
-      </div>
-    </div>
-  </footer>
-
-  <button class="back-to-top" aria-label="Voltar ao topo">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
-  </button>
-
-  <script src="js/main.js" defer></script>
 </body>
 </html>

@@ -1,176 +1,55 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ConheÃ§a mais sobre Victor Marra: estudante de Americana-SP, seus interesses, objetivos e trajetÃ³ria.">
-  <meta name="author" content="Victor Marra">
-  <meta name="theme-color" content="#651dd8">
-  <meta name="robots" content="index, follow">
-  <meta property="og:title" content="Sobre | Victor Marra">
-  <meta property="og:description" content="ConheÃ§a a trajetÃ³ria, os objetivos e os interesses de Victor Marra.">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:image" content="img/victor.webp">
-  <title>Sobre | Victor Marra</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarraSite | Sobre mim</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Pular para o conteÃºdo</a>
-  <div class="page-bg" aria-hidden="true"></div>
 
-  <header class="site-header">
-    <nav class="nav-bar" aria-label="NavegaÃ§Ã£o principal">
-      <a class="brand" href="index.html" aria-label="PÃ¡gina inicial">
-        <span class="brand-mark" aria-hidden="true">VM</span>
-        <span class="brand-name">Victor <span>Marra</span></span>
-      </a>
-      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="menu-principal">
-        <li><a href="index.html">InÃ­cio</a></li>
-        <li><a href="sobre.html" class="active" aria-current="page">Sobre</a></li>
-        <li><a href="projetos.html">Projetos</a></li>
-        <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="gostos.html">Gostos</a></li>
-        <li><a href="galeria.html">Galeria</a></li>
-        <li><a href="contato.html" class="nav-cta">Contato</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main id="conteudo">
-    <section class="page-hero">
-      <div class="container page-hero-inner">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">InÃ­cio</a>
-          <span class="sep" aria-hidden="true">/</span>
-          <span class="current">Sobre</span>
+    <!-- Cabeçalho com o nome do site e o menu -->
+    <header class="cabecalho">
+        <p class="logo">MarraSite</p>
+        <nav class="menu">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre mim</a>
+            <a href="gostos.html">Gostos</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="projetos.html">Projetos</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="contato.html">Contato</a>
         </nav>
-        <p class="section-kicker reveal">Quem sou eu</p>
-        <h1 class="reveal" style="--delay: 70ms;">Sobre <span class="highlight">mim</span></h1>
-        <p class="reveal" style="--delay: 140ms;">Um pouco da minha histÃ³ria, dos meus objetivos e do que me inspira a aprender e evoluir todos os dias.</p>
-      </div>
-    </section>
+    </header>
 
-    <section class="section">
-      <div class="container">
-        <div class="about-preview">
-          <div class="about-preview-media reveal">
-            <img src="img/victor.webp" alt="Foto de Victor Marra" loading="eager" fetchpriority="high" decoding="async" width="640" height="640">
-          </div>
-          <div class="about-preview-content reveal" style="--delay: 100ms;">
-            <p class="section-kicker">Minha histÃ³ria</p>
-            <h2 class="section-title">Prazer, eu sou o <span class="highlight">Victor</span></h2>
-            <p>Meu nome Ã© Victor Marra. Sou estudante e gosto de aprender coisas novas, tecnologia e criar projetos. Acredito que cada projeto, por menor que seja, Ã© uma oportunidade de crescer.</p>
-            <p>Fora do mundo da tecnologia, tambÃ©m gosto de jogar bola, treinar, jogar, ouvir mÃºsicas, ler e estudar. Busco equilÃ­brio entre disciplina, lazer e evoluÃ§Ã£o pessoal.</p>
-            <ul class="info-list">
-              <li><span class="label">Nome</span><span class="value">Victor Marra</span></li>
-              <li><span class="label">Idade</span><span class="value">16 anos</span></li>
-              <li><span class="label">Cidade</span><span class="value">Americana - SP</span></li>
-              <li><span class="label">Escolaridade</span><span class="value">Ensino MÃ©dio</span></li>
-              <li><span class="label">GitHub</span><span class="value"><a href="https://github.com/marravictor" target="_blank" rel="noopener noreferrer">github.com/marravictor</a></span></li>
-              <li><span class="label">LinkedIn</span><span class="value"><a href="https://www.linkedin.com/in/victor-marra-11ab88402/" target="_blank" rel="noopener noreferrer">Victor Marra</a></span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- Conteúdo principal da página -->
+    <main class="conteudo">
+        <h1>Sobre mim</h1>
 
-    <section class="section-sm">
-      <div class="container">
-        <div class="grid-2">
-          <article class="card reveal" style="--delay: 60ms;">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg>
-            </div>
-            <h3>Objetivos</h3>
-            <p>Quero evoluir minhas habilidades e construir um futuro na Ã¡rea do Direito, com o objetivo de seguir carreira como delegado. Acredito que dedicaÃ§Ã£o, estudo e disciplina sÃ£o a base para chegar lÃ¡.</p>
-          </article>
-          <article class="card reveal" style="--delay: 120ms;">
-            <div class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
-            </div>
-            <h3>O que me move</h3>
-            <p>Gosto de aprender na prÃ¡tica, seja criando projetos, explorando novas tecnologias ou buscando conhecimento. TambÃ©m valorizo o esporte, a leitura e os momentos que me ajudam a manter o foco e a mente leve.</p>
-          </article>
+        <!-- Caixa com informações pessoais -->
+        <div class="caixa">
+            <h2>Informações</h2>
+            <img src="img/victor.webp" alt="Foto de Victor Marra">
+            <p><strong>Nome:</strong> Victor Marra</p>
+            <p><strong>Idade:</strong> 16 anos</p>
+            <p><strong>Cidade:</strong> Americana - SP</p>
+            <p><strong>Escolaridade:</strong> Ensino Médio</p>
+            <p>Meu nome é Victor Marra. Gosto de aprender coisas novas, tecnologia e criar projetos.</p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/marravictor" target="_blank">Clique aqui para saber mais</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/victor-marra-11ab88402/" target="_blank">Clique aqui para saber mais</a></p>
         </div>
-      </div>
-    </section>
 
-    <section class="section-sm">
-      <div class="container">
-        <div class="cta-banner reveal">
-          <div>
-            <p class="section-kicker">Vamos conversar</p>
-            <h2>Quer saber mais?</h2>
-            <p>Veja meus projetos ou entre em contato pelas redes e pelo formulÃ¡rio do site.</p>
-          </div>
-          <div class="cta-actions">
-            <a href="projetos.html" class="btn btn-primary">Ver projetos</a>
-            <a href="contato.html" class="btn btn-outline">Contato</a>
-          </div>
+        <!-- Caixa com objetivos -->
+        <div class="caixa">
+            <h2>Objetivos</h2>
+            <p>Quero seguir na área de direito e crescer profissionalmente.</p>
         </div>
-      </div>
-    </section>
-  </main>
+    </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="brand" href="index.html">
-            <span class="brand-mark" aria-hidden="true">VM</span>
-            <span class="brand-name">Victor <span>Marra</span></span>
-          </a>
-          <p>PortfÃ³lio pessoal criado para compartilhar minha trajetÃ³ria, interesses e projetos.</p>
-          <div class="footer-social">
-            <a class="social-link" href="https://github.com/marravictor" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.17c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.98 10.98 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            </a>
-            <a class="social-link" href="https://www.linkedin.com/in/victor-marra-11ab88402/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
-            </a>
-            <a class="social-link" href="mailto:marravictor6@gmail.com" aria-label="E-mail">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m22 7-8.97 6.3a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="footer-col">
-          <h4>NavegaÃ§Ã£o</h4>
-          <ul class="footer-links">
-            <li><a href="index.html">InÃ­cio</a></li>
-            <li><a href="sobre.html">Sobre</a></li>
-            <li><a href="projetos.html">Projetos</a></li>
-            <li><a href="galeria.html">Galeria</a></li>
-            <li><a href="contato.html">Contato</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Interesses</h4>
-          <ul class="footer-links">
-            <li><a href="hobbies.html">Hobbies</a></li>
-            <li><a href="gostos.html">Gostos pessoais</a></li>
-            <li><a href="projetos.html">Meus projetos</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="current-year">2026</span> Victor Marra. Todos os direitos reservados.</p>
-        <p>Feito com HTML, CSS e JavaScript.</p>
-      </div>
-    </div>
-  </footer>
+    <!-- Rodapé do site -->
+    <footer class="rodape">
+        <p>Site criado por Victor Marra - 2026</p>
+    </footer>
 
-  <button class="back-to-top" aria-label="Voltar ao topo">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
-  </button>
-
-  <script src="js/main.js" defer></script>
 </body>
 </html>
